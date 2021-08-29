@@ -11,11 +11,8 @@ Apresentação da Diretoria
 ***
 
 Marcelo Nobre de Morais
-
 Telefone (11) 97071-4886 / (11) 2677-1560
-
 e-mail: marcnobremorais@gmail.com
-
 Assunção SBC-SP
 
 Objetivos
