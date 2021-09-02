@@ -6,7 +6,25 @@ A ideia de desenvolver um negocio voltado ao ramo de prestação de serviços se
 Apresentação da Diretoria
 
 * João
-* Lucas
+
+***
+
+Lucas Garcia Lopes
+
+e-mail: glopes.lucas@gmail.com
+
+Pq. das Nações, Santo André-SP
+
+
+Formação
+
+• Graduando em Ciência da Computação no Centro Universitário FEI, previsão para conclusão do curso em julho de 2023.
+• Técnico em Mecatrônica, Etec Júlio de Mesquita, concluído em dezembro de 2017.
+
+Informações adicionais
+
+• Possuo conhecimentos nas seguintes linguagens de programação: JavaScript, Python.
+• Inglês avançado.
 
 ***
 
