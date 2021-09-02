@@ -19,6 +19,7 @@ Pq. das Nações, Santo André-SP
 Formação
 
 • Graduando em Ciência da Computação no Centro Universitário FEI, previsão para conclusão do curso em julho de 2023.
+
 • Técnico em Mecatrônica, Etec Júlio de Mesquita, concluído em dezembro de 2017.
 
 Informações adicionais
