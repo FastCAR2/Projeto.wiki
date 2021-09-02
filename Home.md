@@ -10,6 +10,6 @@ A missão da FastCAR é oferecer aluguel de carros confiáveis para as pessoas, 
 
 VALORES
 
-Sempre visamos a segurança em nossa empresa, com o intuito de as partes envolvidas saiam satisfeitas após uma transação bem feita.
+Sempre visamos a segurança em nossa empresa, com o intuito de as partes envolvidas saírem sempre satisfeitas após uma transação.
 
 
