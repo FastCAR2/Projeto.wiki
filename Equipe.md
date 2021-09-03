@@ -7,6 +7,8 @@ Apresentação da Diretoria
 
 * João Gabriel de Sousa Assis
 
+contato: unifjassis@fei.edu.br
+
 Formação: pós graduado em ciência de dados por uma das maiores educadoras do Brasil, especialista em estratégias para obter resultado usando analise e a complexidade de dados.
 
 Ultimas experiências:
