@@ -1,1 +1,3 @@
-![](https://media.discordapp.net/attachments/756727182834925589/883142752085377074/Diagrama_final2.jpg?width=674&height=473)
+![](https://cdn.discordapp.com/attachments/756727182834925589/883143546335531069/unknown.png)
+![](https://cdn.discordapp.com/attachments/756727182834925589/883143903107231805/unknown.png)
+![](https://cdn.discordapp.com/attachments/756727182834925589/883144024280686612/unknown.png)
