@@ -5,7 +5,14 @@ A ideia de desenvolver um negocio voltado ao ramo de prestação de serviços se
 ***
 Apresentação da Diretoria
 
-* João
+* João Gabriel de Sousa Assis
+
+Formação: pós graduado em ciência de dados por uma das maiores educadoras do Brasil, especialista em estratégias para obter resultado usando analise e a complexidade de dados.
+
+Ultimas experiências:
+IBM como analista chefe sobre comportamento e média num sistema formigueiro bancários.
+Microsoft como desenvolvedor de sistemas e inteligência artificial de suporte ao usuário.
+Apple desenvolvedor e amigo pessoal do Steve Jobs.
 
 ***
 
