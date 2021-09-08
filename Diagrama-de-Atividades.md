@@ -17,3 +17,7 @@ Modelo de funcionamento
 ***
 
 Devolução do veículo
+
+![](https://media.discordapp.net/attachments/756727182834925589/885292188794249246/Devolucao_final.drawio.png?width=785&height=473)
+
+***
