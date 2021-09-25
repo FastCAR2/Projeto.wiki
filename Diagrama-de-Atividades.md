@@ -4,7 +4,7 @@ Cadastro de proprietário
 
 ***
 
-![](https://cdn.discordapp.com/attachments/756727182834925589/883152508887908352/unknown.png)
+![](https://cdn.discordapp.com/attachments/756727182834925589/891468616002846761/Diagrama_cadastro_usuario.drawio.png)
 
 ***
 
@@ -12,7 +12,7 @@ Modelo de funcionamento
 
 ***
 
-![](https://cdn.discordapp.com/attachments/756727182834925589/883153617614405632/Diagrama_atualizado_5.drawio.png)
+![](https://cdn.discordapp.com/attachments/756727182834925589/891468592288235540/Diagrama_modelo_de_funcionamento.drawio.png)
 
 ***
 
