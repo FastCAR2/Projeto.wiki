@@ -1,4 +1,4 @@
-# * Especificação | UC001 Realizar Pedido
+# Especificação | UC001 Realizar Pedido
 
 ## Caso de Uso
 
