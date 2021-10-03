@@ -14,11 +14,39 @@
 
 ## Pré-condição
 
-> 1. Nome do Proprietário do veículo, CPF do Proprietário do veículo, número da placa do veículo, marca do veículo, cor do veículo, valor do aluguel diário do veículo.
+> 1. Nome do Proprietário do veículo, CPF do Proprietário do veículo, número da placa do veículo, marca do veículo, modelo do veículo, cor do veículo, valor do aluguel diário do veículo, ano do veículo, CPF do cliente, Nome do cliente, endereço do cliente, número de contato do cliente, dia de início, dia de término, disponibilidade do veículo, número do pedido, dias de aluguel, disponibilidade do veículo.
 
 > 2. CPF do cliente em dia com o SERASA.
 
- Fluxo Principal  1. Sistema solicita os dados referentes a passagem (dados de origem e destino, data e quantidade de passageiros)  2.Cliente informa os dados referentes à passagem:  ida e volta (ou somente ida);  cidades de origem e de destino;  data de ida e volta (ou somente ida);  quantidade de adultos;  quantidade de crianças.  3. Sistema valida os dados do critério de busca.  4. Sistema verifica disponibilidade de assentos nos vôos correspondentes.  5. Sistema calcula valor da passagem dos vôos disponíveis que satisfazem os dados informados.  6. Sistema exibe vôos disponíveis (data e número do vôo, hora de saída e chegada, escalas e/ou conexões, preço e taxas de embarque);  7. Cliente seleciona vôo de ida ou vôos de ida/volta de interesse.  8. Sistema exibe os detalhes do vôo selecionado e o contrato.  9. Cliente escolhe sair do sistema. O caso de uso é encerrado.
+## Fluxo Principal
 
+> 1. Sistema solicita os dados referentes ao veículo (marca, ano e modelo do veículo).
+> 2. Cliente informa os dados acima.
+> 3. Sistema informa catálogo de carros filtrado pelas informações do cliente (Nome do Proprietário do veículo, CPF do Proprietário do veículo, número da placa do veículo, marca do veículo, cor do veículo, valor do aluguel diário do veículo).
+> 4. Cliente Seleciona o veículo desejado.
+> 5. Sistema solicita confirmação do pedido ao cliente (número do pedido, dias de aluguel, valor, dia de início).
+> 6. Cliente confirma pedido.
+> 7. Sistema informa status do pedido (Nome do Proprietário do veículo, CPF do Proprietário do veículo, número da placa do veículo, marca do veículo, cor do veículo, valor do aluguel diário do veículo, pedido em análise esperando confirmação da empresa).
+> 8. Sistema informa ordem de pedido do cliente ao funcionário (CPF do cliente, Nome do cliente, endereço do cliente, número de contato do cliente, dia de início, dia de término, disponibilidade do veículo, modelo do carro escolhido, CPF do proprietário do veículo escolhido, disponibilidade do veículo).
+> 9. Funcionário aprova confirmação do pedido.
+
+## Fluxos Alternativos 
+
+> 1. Cliente decide confirmar pedido.
+>> Seleciona botão de confirmar pedido.
+> 2. Cliente decide alterar pedido.
+>> Seleciona botão home para refazer pedido.
+
+## Fluxo de Exceção
+
+> Nenhuma.
+
+## Extensões
+
+> UC009 | Carro não disponível no catálogo.
+
+## Inclusões
+
+> Nenhuma.
 
 
