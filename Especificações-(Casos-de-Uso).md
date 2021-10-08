@@ -90,7 +90,7 @@
 
 ## Extensões
 
-> Nenhuma.
+> UC010 | Usuário não responde acionar setor jurídico
 
 ## Inclusões
 
