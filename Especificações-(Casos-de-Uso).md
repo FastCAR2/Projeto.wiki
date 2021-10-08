@@ -70,12 +70,18 @@
 
 ## Fluxo Principal
 
->1.Sistema notifica usuário e funcionário sobre o término do período de aluguel. 
->2.Cliente recebe notificação. 
->3.Cliente devolve o carro. 
+>1.Sistema notifica usuário e funcionário sobre o término do período de aluguel.
+
+>2.Cliente recebe notificação.
+
+>3.Cliente devolve o carro.
+
 >4.Cliente notifica a empresa que realizou a devolução.
->5.Funcionário entra em contato com proprietário do veículo para confirmar devolução. 
->6.Funcionário confirma devolução. 
+
+>5.Funcionário entra em contato com proprietário do veículo para confirmar devolução.
+
+>6.Funcionário confirma devolução.
+
 >7.Funcionário deposita o pagamento para o proprietário. 
 
 ## Fluxos Alternativos 
@@ -84,13 +90,15 @@
 
 ## Fluxo de Exceção
 
->1.Cliente não devolve o carro. 
->2.Setor jurídico é acionado. 
+>1.Cliente não devolve o carro.
+
+>2.Setor jurídico é acionado.
+
 >3.Funcionário deposita o pagamento para o proprietário. 
 
 ## Extensões
 
-> UC010 | Usuário não responde acionar setor jurídico
+> UC010 | Usuário não responde, acionar setor jurídico
 
 ## Inclusões
 
