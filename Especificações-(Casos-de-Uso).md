@@ -2,7 +2,7 @@
 
 ## Esquema
 
-> ![](https://cdn.discordapp.com/attachments/891495312785559589/893983808104300625/Realizar_Pedido.PNG)
+> ![](https://cdn.discordapp.com/attachments/891495312785559589/896508996087873546/passo1.png)
 
 ## Caso de Uso
 
