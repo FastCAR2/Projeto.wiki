@@ -52,8 +52,7 @@
 
 ## Esquema
 
->![](https://cdn.discordapp.com/attachments/756727182834925589/895754620448681984/Devolucao_-_casos_de_uso.png)
-
+>![](https://media.discordapp.net/attachments/756727182834925589/897311006282379294/Untitled_Diagram.png)
 ## Caso de Uso
 
 >UC003 - Devolução do veículo 
