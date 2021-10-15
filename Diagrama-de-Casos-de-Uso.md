@@ -10,7 +10,7 @@ Realiza Cadastro, Consulta catálogo, Realiza pagamento.
 
 ### Proprietário
 
-Realiza Cadastro, Consulta status do pedido.
+Realiza Cadastro pessoal e do veículo, consulta status do cadastro e se há pedidos.
 
 ### Funcionário
 
