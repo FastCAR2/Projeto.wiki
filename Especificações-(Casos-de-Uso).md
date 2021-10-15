@@ -59,6 +59,8 @@
 
 ## Sumário
 
+> O proprietário cadastra seu veículo no catálogo e aguarda pedidos.
+
 >UC003 - Devolução do veículo 
 
 ## Sumário
