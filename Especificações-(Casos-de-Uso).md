@@ -48,6 +48,17 @@
 
 > Nenhuma.
 
+> UC002 - Realizar cadastro
+
+## Sumário
+
+> O proprietário cadastra seu veículo no catálogo e aguarda pedidos.
+
+## Pré-condição
+
+> 1. Dados pessoais(Nome, CPF, Endereço, Dados bancários).
+> 2. dados do veículo(marca, modelo, placa, cor, RENAVAM, documentação).
+
 # Especificação | UC003 - Devolução do veículo
 
 ## Esquema
@@ -60,17 +71,6 @@
 ![](https://media.discordapp.net/attachments/884563806250995717/898368572718456862/espec_caso_de_uso_proprietario.png)
 
 ## Caso de Uso
-
-> UC002 - Realizar cadastro
-
-## Sumário
-
-> O proprietário cadastra seu veículo no catálogo e aguarda pedidos.
-
-## Pré-condição
-
-> 1. Dados pessoais(Nome, CPF, Endereço, Dados bancários).
-> 2. dados do veículo(marca, modelo, placa, cor, RENAVAM, documentação).
 
 >UC003 - Devolução do veículo 
 
