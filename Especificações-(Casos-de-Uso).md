@@ -53,6 +53,7 @@
 ## Esquema
 ![](https://media.discordapp.net/attachments/884563806250995717/898368572718456862/espec_caso_de_uso_proprietario.png)
 
+## Caso de Uso
 > UC002 - Realizar cadastro
 
 ## Sumário
