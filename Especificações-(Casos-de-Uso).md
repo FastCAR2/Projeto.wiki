@@ -64,6 +64,31 @@
 > 1. Dados pessoais(Nome, CPF, Endereço, Dados bancários).
 > 2. dados do veículo(marca, modelo, placa, cor, RENAVAM, documentação).
 
+## Fluxo Principal
+
+> 1. Sistema solicita os dados referentes ao proprietário (nome, cpf, endereço e dados bancários).
+> 1. Sistema solicita os dados referentes ao veículo (marca, ano e modelo do veículo, placa e renavam).
+> 2. Proprietário preenche os dados acima.
+> 3. Sistema cadastra o veículo.
+> 4. Sistema deixa o cadastro em aguardo até um funcionário aprova-lo.
+
+## Fluxos Alternativos 
+
+> 1. Proprietário preenche informações erradas e o sistema notifica.
+> 2. Proprietário cancela cadastro antes de ser aprovado.
+
+## Fluxo de Exceção
+
+> Nenhuma.
+
+## Extensões
+
+> Nenhuma.
+
+## Inclusões
+
+> Nenhuma.
+
 # Especificação | UC003 - Devolução do veículo
 
 ## Esquema
