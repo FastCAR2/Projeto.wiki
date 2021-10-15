@@ -55,6 +55,10 @@
 >![](https://media.discordapp.net/attachments/756727182834925589/897311006282379294/Untitled_Diagram.png)
 ## Caso de Uso
 
+>UC002 - Cadastro de veículo
+
+## Sumário
+
 >UC003 - Devolução do veículo 
 
 ## Sumário
