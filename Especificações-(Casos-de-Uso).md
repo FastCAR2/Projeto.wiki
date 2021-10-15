@@ -48,6 +48,11 @@
 
 > Nenhuma.
 
+># Especificação | UC002 - Cadastro de veículo
+
+## Esquema
+![](https://media.discordapp.net/attachments/884563806250995717/898368572718456862/espec_caso_de_uso_proprietario.png)
+
 > UC002 - Realizar cadastro
 
 ## Sumário
@@ -64,11 +69,6 @@
 ## Esquema
 
 >![](https://media.discordapp.net/attachments/756727182834925589/897311006282379294/Untitled_Diagram.png)
-
-># Especificação | UC002 - Cadastro de veículo
-
-## Esquema
-![](https://media.discordapp.net/attachments/884563806250995717/898368572718456862/espec_caso_de_uso_proprietario.png)
 
 ## Caso de Uso
 
