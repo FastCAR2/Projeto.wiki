@@ -20,7 +20,7 @@ Classe que representa o indivíduo que quer alugar o veículo, o mesmo herda da 
 
 ## Classe Carro
 
-Classe que informa os atributos característicos do veículo a ser alugado.
+Classe que informa os atributos característicos do veículo a ser alugado, o mesmo compõe a Classe Proprietário.
 
 ## Classe Contato Externo
 
