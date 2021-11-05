@@ -27,7 +27,6 @@
 > 5. Sistema solicita confirmação do pedido ao cliente (número do pedido, dias de aluguel, valor, dia de início).
 > 6. Cliente confirma pedido.
 > 7. Sistema informa status do pedido (Nome do Proprietário do veículo, CPF do Proprietário do veículo, número da placa do veículo, marca do veículo, cor do veículo, valor do aluguel diário do veículo, pedido em análise esperando confirmação da empresa).
-> 8. Sistema informa ordem de pedido do cliente ao funcionário (CPF do cliente, Nome do cliente, endereço do cliente, número de contato do cliente, dia de início, dia de término, disponibilidade do veículo, modelo do carro escolhido, CPF do proprietário do veículo escolhido, disponibilidade do veículo).
 
 ## Fluxos Alternativos 
 
