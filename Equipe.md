@@ -5,7 +5,8 @@ A ideia de desenvolver um negocio voltado ao ramo de prestação de serviços se
 ***
 Apresentação da Diretoria
 
-* João Gabriel de Sousa Assis
+**João Gabriel de Sousa Assis**
+**22.218.026-7**
 
 contato: unifjassis@fei.edu.br
 
@@ -18,7 +19,8 @@ Apple desenvolvedor e amigo pessoal do Steve Jobs.
 
 ***
 
-Lucas Garcia Lopes
+**Lucas Garcia Lopes**
+**22.219.024-1**
 
 e-mail: glopes.lucas@gmail.com
 
@@ -38,15 +40,8 @@ Informações adicionais
 
 ***
 
-Marcelo Nobre de Morais
-
-Telefone (11) 97071-4886 / (11) 2677-1560
-
-e-mail: marcnobremorais@gmail.com
-
-Assunção SBC-SP
-
-
+**Marcelo Nobre de Morais**
+**22.120.033-0**
 
 Objetivos
 
@@ -78,3 +73,11 @@ Informações adicionais
 • Possuo conhecimentos nos seguintes programas: NX, Patran, Nastran, Auto CAD, SolidWorks.
 • Certificado em Competência Transversal em Segurança no Trabalho, concluído emjulho de 2010.
 • Certificado em Competência Transversal em Legislação Trabalhista, concluído em julho de 2010.
+
+**Guilherme C. Lago**
+**22.119.067-1**
+
+**Douglas Rinaldi**
+**22.119.036-6**
+
+Telefone (11) 97071-4886 / (11) 2677-1560
