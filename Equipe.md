@@ -79,5 +79,3 @@ Informações adicionais
 
 **Douglas Rinaldi**
 **22.119.036-6**
-
-Telefone (11) 97071-4886 / (11) 2677-1560
