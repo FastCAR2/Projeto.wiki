@@ -24,19 +24,27 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 
 > ![](https://cdn.discordapp.com/attachments/891495312785559589/896508996087873546/passo1.png)
 
-## Caso de Uso
+## Identificação
 
 > UC001 - Realizar Pedido
 
-## Sumário
+## Função
 
-> O Cliente usa o sistema para pesquisar os carros disponíveis, indicando a marca, ano e modelo do veículo.
+> O Cliente solicita um carro em função do catálogo.
+
+## Atores
+
+> Cliente
 
 ## Pré-condição
 
 > 1. Nome do Proprietário do veículo, CPF do Proprietário do veículo, número da placa do veículo, marca do veículo, modelo do veículo, cor do veículo, valor do aluguel diário do veículo, ano do veículo, CPF do cliente, Nome do cliente, endereço do cliente, número de contato do cliente, dia de início, dia de término, disponibilidade do veículo, número do pedido, dias de aluguel, disponibilidade do veículo.
 
 > 2. CPF do cliente em dia com o SERASA.
+
+## Pós-condição
+
+> Pedido selecionado com sucesso.
 
 ## Fluxo Principal
 
@@ -45,19 +53,13 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 > 3. Sistema informa catálogo de carros filtrado pelas informações do cliente (Nome do Proprietário do veículo, CPF do Proprietário do veículo, número da placa do veículo, marca do veículo, cor do veículo, valor do aluguel diário do veículo).
 > 4. Cliente Seleciona o veículo desejado.
 > 5. Sistema solicita confirmação do pedido ao cliente (número do pedido, dias de aluguel, valor, dia de início).
-> 6. Cliente confirma pedido.
+> 6. Cliente confirma pedido. [FS001]
 > 7. Sistema informa status do pedido (Nome do Proprietário do veículo, CPF do Proprietário do veículo, número da placa do veículo, marca do veículo, cor do veículo, valor do aluguel diário do veículo, pedido em análise esperando confirmação da empresa).
 
-## Fluxos Alternativos 
+## Fluxos Secundário [FS001]
 
-> 1. Cliente decide confirmar pedido.
->> Seleciona botão de confirmar pedido.
-> 2. Cliente decide alterar pedido.
->> Seleciona botão home para refazer pedido.
-
-## Fluxo de Exceção
-
-> Nenhuma.
+> Cliente decide alterar pedido.
+> Seleciona botão home para refazer pedido.
 
 ## Extensões
 
