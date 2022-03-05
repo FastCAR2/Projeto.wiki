@@ -17,3 +17,59 @@ Realiza Cadastro pessoal e do veículo, consulta status do cadastro e se há ped
 Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqueia o cadastro do cliente e proprietário caso aconteça alguma divergência, informa ao cliente se o carro solicitado encontra-se disponível, notifica status do pedido ao proprietário, notifica o cliente quando o aluguel está próximo de encerra, transfere o dinheiro do aluguel para o proprietário, aciona setor jurídico caso o cliente não responde para confirmar a devolução do veículo.
 
 ***
+
+# Especificação | UC001 Realizar Pedido
+
+## Esquema
+
+> ![](https://cdn.discordapp.com/attachments/891495312785559589/896508996087873546/passo1.png)
+
+## Caso de Uso
+
+> UC001 - Realizar Pedido
+
+## Sumário
+
+> O Cliente usa o sistema para pesquisar os carros disponíveis, indicando a marca, ano e modelo do veículo.
+
+## Pré-condição
+
+> 1. Nome do Proprietário do veículo, CPF do Proprietário do veículo, número da placa do veículo, marca do veículo, modelo do veículo, cor do veículo, valor do aluguel diário do veículo, ano do veículo, CPF do cliente, Nome do cliente, endereço do cliente, número de contato do cliente, dia de início, dia de término, disponibilidade do veículo, número do pedido, dias de aluguel, disponibilidade do veículo.
+
+> 2. CPF do cliente em dia com o SERASA.
+
+## Fluxo Principal
+
+> 1. Sistema solicita os dados referentes ao veículo (marca, ano e modelo do veículo).
+> 2. Cliente informa os dados acima.
+> 3. Sistema informa catálogo de carros filtrado pelas informações do cliente (Nome do Proprietário do veículo, CPF do Proprietário do veículo, número da placa do veículo, marca do veículo, cor do veículo, valor do aluguel diário do veículo).
+> 4. Cliente Seleciona o veículo desejado.
+> 5. Sistema solicita confirmação do pedido ao cliente (número do pedido, dias de aluguel, valor, dia de início).
+> 6. Cliente confirma pedido.
+> 7. Sistema informa status do pedido (Nome do Proprietário do veículo, CPF do Proprietário do veículo, número da placa do veículo, marca do veículo, cor do veículo, valor do aluguel diário do veículo, pedido em análise esperando confirmação da empresa).
+
+## Fluxos Alternativos 
+
+> 1. Cliente decide confirmar pedido.
+>> Seleciona botão de confirmar pedido.
+> 2. Cliente decide alterar pedido.
+>> Seleciona botão home para refazer pedido.
+
+## Fluxo de Exceção
+
+> Nenhuma.
+
+## Extensões
+
+> Nenhuma.
+
+## Inclusões
+
+> Nenhuma.
+
+># Especificação | UC002 - Cadastro de veículo
+
+## Esquema
+![](https://media.discordapp.net/attachments/884563806250995717/898368572718456862/espec_caso_de_uso_proprietario.png)
+
+## Caso de Uso
