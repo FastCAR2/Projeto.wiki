@@ -77,5 +77,25 @@ Informações adicionais
 **Guilherme C. Lago**
 **22.119.067-1**
 
+Formação: 
+• Cursando Ciências da computação  no Centro Universitário FEI (2019/2023).
+
+Experiências profissionais:
+
+• Estagiário em Mercedes-Benz Do Brasil:
+- Manutenção e desenvolvimento em Access e VBA
+- Desenvolvimento de automações em Python
+- Aplicação de DataSciencie em Python, utilizando Pandas
+
+
+
+
+
+
+
+
+
+
+
 **Douglas Rinaldi**
 **22.119.036-6**
