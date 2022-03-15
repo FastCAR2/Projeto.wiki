@@ -148,3 +148,85 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 
 ## Inclusões
 > Nenhuma.
+
+# Especificação | UC002 Realizar Cadastro
+
+## Esquema
+> ![](https://cdn.discordapp.com/attachments/884563806250995714/953087878064373801/cadastro.png)
+
+## Identificação
+> UC002 - Realizar Pedido
+
+## Função
+> O Cliente ou proprietário cadastra suas informações pessoais no sistema.
+
+## Atores
+> Cliente
+> Proprietário
+
+## Pré-condição
+> 1. Titular da conta possuir todos os dados exigidos, acesso a internet.
+> 2. CPF do cliente em dia com o SERASA.
+
+## Pós-condição
+> Cadastro realizado com sucesso.
+
+## Fluxo Principal
+> 1. Sistema solicita dados pessoais.
+> 2. Titular preenche dados pessoais.
+> 3. Sistema consulta se informações estão corretas e se existe CPF. [FS002]
+> 4. Sistema confirma cadastro e solicita que titular confirme via link por e-mail ativação da conta.
+> 5. Titular acessa link e ativa conta. [FS002]
+> 6. Sistema informa que conta foi ativada com sucesso.
+
+## Fluxos Secundário [FS001]
+> Titular preenche informações incorretas.
+
+## Fluxos Secundário [FS002]
+> Titular não acessa link de ativação.
+
+## Extensões
+> Nenhuma.
+
+## Inclusões
+> Nenhuma.
+
+# Especificação | UC004 Verificar pedido
+
+## Esquema
+> ![](https://cdn.discordapp.com/attachments/884563806250995714/953099294381052044/verificar_pedido.png)
+
+## Identificação
+> UC004 - Verificar pedido
+
+## Função
+> O proprietário checa se existe algum pedido de aluguel para seu veículo.
+> O funcionário também tem autonomia para checar pedidos em qualquer proprietário.
+
+## Atores
+> Funcionário
+> Proprietário
+
+## Pré-condição
+> 1. Proprietario tenha cadastro ativo.
+> 2. Veículo esteja com cadastro ativo.
+> 3. Proprietário e funcionário estejam corretamente logados no sistema.
+
+## Pós-condição
+> Consulta em suposto pedido ré realizado com sucesso.
+
+## Fluxo Principal
+> 1. Proprietario/Funcionario fazem login no sistema. [FS001]
+> 2. Proprietario/Funcionario acessam a consulta de pedidos.
+> 3. Sistema consulta possíveis pedidos.
+> 4. Sistema informa pedidos disponíveis.
+
+## Fluxos Secundário [FS001]
+> Proprietario/Funcionarionão não conseguem realizar login.
+>> Caso proprietario/funcionarionão não consiga realizar o login, o sistema trava inpedindo por alguns segundos novas tentativas.
+
+## Extensões
+> Nenhuma.
+
+## Inclusões
+> Nenhuma.
