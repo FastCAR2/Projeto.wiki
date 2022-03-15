@@ -72,34 +72,26 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 # Especificação | UC002 Realizar Cadastro
 
 ## Esquema
-
-> ![](https://discordapp.com/channels/884563806250995712/884563806250995714/953087878391550002)
+> ![](https://cdn.discordapp.com/attachments/884563806250995714/953087878064373801/cadastro.png)
 
 ## Identificação
-
 > UC002 - Realizar Pedido
 
 ## Função
-
 > O Cliente ou proprietário cadastra suas informações pessoais no sistema.
 
 ## Atores
-
 > Cliente
 > Proprietário
 
 ## Pré-condição
-
 > 1. Titular da conta possuir todos os dados exigidos, acesso a internet.
-
 > 2. CPF do cliente em dia com o SERASA.
 
 ## Pós-condição
-
 > Cadastro realizado com sucesso.
 
 ## Fluxo Principal
-
 > 1. Sistema solicita dados pessoais.
 > 2. Titular preenche dados pessoais.
 > 3. Sistema consulta se informações estão corretas e se existe CPF. [FS002]
