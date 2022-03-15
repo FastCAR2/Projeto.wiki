@@ -110,3 +110,41 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 
 ## Inclusões
 > Nenhuma.
+
+# Especificação | UC003 Pagamento
+
+## Esquema
+> ![](https://cdn.discordapp.com/attachments/884563806250995714/953094895634120724/pagamento.png)
+
+## Identificação
+> UC003 - Pagamento
+
+## Função
+> O cliente realiza um pagamento referente ao aluguel contratado.
+
+## Atores
+> Cliente
+
+## Pré-condição
+> 1. Contrato de aluguel já tenha sido finalizado.
+> 2. Veículo já tenha sido devolvido.
+
+## Pós-condição
+> Pagamento realizado com sucesso.
+
+## Fluxo Principal
+> 1. Sistema busca valores financeiros pendentes.
+> 2. Sistema informa boletos para cada pendencia financeira.
+> 3. Cliente realiza pagamento. [FS001]
+> 4. Sistema da baixa no pagamento.
+> 5. Sistema informa situação fical OK.
+
+## Fluxos Secundário [FS001]
+> Cliente não realiza pagamento.
+>> Caso cliente não realize pagamento em determinado tempo sistema gera cobrança nos orgãos cabiveis.
+
+## Extensões
+> Nenhuma.
+
+## Inclusões
+> Nenhuma.
