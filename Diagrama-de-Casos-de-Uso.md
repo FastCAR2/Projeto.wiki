@@ -264,3 +264,89 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 
 ## Inclusões
 > Nenhuma.
+
+# Especificação | UC007 Notificar termino aluguel
+
+## Esquema
+> ![](https://cdn.discordapp.com/attachments/884563806250995714/953464003861049395/notificar_termino_aluguel.png)
+
+## Identificação
+> UC007 - Notificar termino aluguel
+
+## Função
+> O funcionario checa se todos os alugueis em em atraso ou proximos de atrasar ja foram notificados pelo sistema.
+
+## Atores
+> Funcionário
+
+## Pré-condição
+> 1. Aluguel ter sido realizado com sucesso.
+> 2. Veículo ainda esteja em posso do cliente.
+> 3. Data final esteja próxima ou vencida.
+
+## Pós-condição
+> Cliente é notificado por algum meio de comunicação cadastrado sobre data de vencimento e situação atual.
+
+## Fluxo Principal
+> 1. Funcionario fazem login no sistema. [FS001]
+> 2. Funcionario acessa o sistema.
+> 3. Funcionario checa informações. [FS002]
+> 4. Funcionario re-envia informações para cliente. [FS003]
+
+## Fluxos Secundário [FS001]
+> Funcionarionão não conseguem realizar login.
+
+## Fluxos Secundário [FS002]
+> Informações fiscais estão incorretas.
+
+## Fluxos Secundário [FS003]
+> Cliente não recebe notificação.
+
+## Extensões
+> Nenhuma.
+
+## Inclusões
+> Nenhuma.
+
+# Especificação | UC008 Pagar proprietário
+
+## Esquema
+> ![](https://cdn.discordapp.com/attachments/884563806250995714/953465336299135026/pagamento_proprietario.png)
+
+## Identificação
+> UC007 - Checar pagamento ao proprietário
+
+## Função
+> O funcionario checa se todos os alugueis realizados foram pagos pelo sistema.
+
+## Atores
+> Funcionário
+
+## Pré-condição
+> 1. Aluguel ter sido realizado com sucesso.
+> 2. Veículo já tenha sido devolvido ao proprietário.
+> 3. Dados bancários do proprietário estejam corretos.
+
+## Pós-condição
+> Proprietário é informado que o valor ja foi depositado em conta cadastrada.
+
+## Fluxo Principal
+> 1. Funcionario fazem login no sistema. [FS001]
+> 2. Funcionario acessa o sistema.
+> 3. Funcionario checa informações. [FS002]
+> 4. Funcionario autorizada pagamento na conta cadastrada. [FS003]
+
+## Fluxos Secundário [FS001]
+> Funcionarionão não conseguem realizar login.
+
+## Fluxos Secundário [FS002]
+> Informações bancárias estão incorretas.
+
+## Fluxos Secundário [FS003]
+> Proprietário não recebe valor por outras questões.
+
+## Extensões
+> Nenhuma.
+
+## Inclusões
+> Nenhuma.
