@@ -188,3 +188,79 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 
 ## Inclusões
 > Nenhuma.
+
+# Especificação | UC005 Verificar cadastro
+
+## Esquema
+> ![](https://cdn.discordapp.com/attachments/884563806250995714/953453412773691432/verifica.png)
+
+## Identificação
+> UC005 - Verificar cadastro
+
+## Função
+> O proprietário confere se o sistema não deixou nenhum erro relacionado a entrada de dados do cadastro.
+
+## Atores
+> Funcionário
+
+## Pré-condição
+> 1. Proprietario tenha cadastro ativo.
+> 2. Cliente tenha cadastro ativo.
+> 3. Funcionário esteja corretamente logado no sistema.
+
+## Pós-condição
+> Cadastro permanece correto ou é modificado.
+
+## Fluxo Principal
+> 1. Funcionario fazem login no sistema. [FS001]
+> 2. Funcionario acessam o cadastro.
+> 3. Funcionari checa informações.
+
+## Fluxos Secundário [FS001]
+> Funcionarionão não conseguem realizar login.
+
+## Extensões
+> Nenhuma.
+
+## Inclusões
+> Nenhuma.
+
+# Especificação | UC006 Acionar setor jurídico
+
+## Esquema
+> ![](https://cdn.discordapp.com/attachments/884563806250995714/953455348730179625/setor_juridico.png)
+
+## Identificação
+> UC006 - Acionar setor jurídico
+
+## Função
+> O funcionario aciona o setor jurídico para que seja regularizada a situação financeira do aluguel.
+
+## Atores
+> Funcionário
+
+## Pré-condição
+> 1. Situação financeira do aluguel esta em atraso.
+> 2. Veículo não tenha sido devolvido.
+> 3. Pagamento não tenha sido realizado.
+
+## Pós-condição
+> Cliente é notificado por orgãos competentes responsaveis por atrasos ou não pagamentos.
+
+## Fluxo Principal
+> 1. Funcionario fazem login no sistema. [FS001]
+> 2. Funcionario acessa o sistema.
+> 3. Funcionario checa informações. [FS002]
+> 4. Funcionario envia informações para setor juridico.
+
+## Fluxos Secundário [FS001]
+> Funcionarionão não conseguem realizar login.
+
+## Fluxos Secundário [FS002]
+> Informações fiscais estão incorretas.
+
+## Extensões
+> Nenhuma.
+
+## Inclusões
+> Nenhuma.
