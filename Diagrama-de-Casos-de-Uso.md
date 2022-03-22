@@ -69,32 +69,78 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 
 > Nenhuma.
 
-# Especificação | UC002 Realizar Cadastro
+# Especificação | UC002 Realizar Cadastro Proprietário
 
 ## Esquema
 > ![](https://cdn.discordapp.com/attachments/884563806250995714/953087878064373801/cadastro.png)
 
 ## Identificação
-> UC002 - Realizar Pedido
+> UC021 - Realizar Cadastro Proprietário
 
 ## Função
-> O Cliente ou proprietário cadastra suas informações pessoais no sistema.
+> O proprietário cadastra suas informações pessoais e seu veículo no sistema.
 
 ## Atores
-> Cliente
 > Proprietário
 
 ## Pré-condição
-> 1. Titular da conta possuir todos os dados exigidos, acesso a internet.
-> 2. CPF do cliente em dia com o SERASA.
+> 1. Titular da conta possuir todos os dados exigidos e acesso a internet.
+> 2. Veículo estar regularizado junto ao orgão responsavel no país.
 
 ## Pós-condição
-> Cadastro realizado com sucesso.
+> Cadastro pessoal realizado com sucesso.
+> Cadastro veículo realizado com sucesso.
 
 ## Fluxo Principal
 > 1. Sistema solicita dados pessoais.
 > 2. Titular preenche dados pessoais.
-> 3. Sistema consulta se informações estão corretas e se existe CPF. [FS002]
+> 3. Sistema consulta se informações estão corretas e se existe CPF. [FS001]
+> 4. Sistema solicita dados veículares.
+> 5. Titular preenche dados do veículo.
+> 6. Sistema consulta se informações estão corretas e se situação junto ao detran esta ok. [FS002]
+> 7. Sistema confirma cadastro e solicita que titular confirme via link por e-mail ativação da conta.
+> 8. Titular acessa link e ativa conta. [FS003]
+> 9. Sistema informa que conta foi ativada com sucesso.
+
+## Fluxos Secundário [FS001]
+> Titular preenche informações incorretas.
+
+## Fluxos Secundário [FS002]
+> Veículo tem debitos pendentes.
+
+## Fluxos Secundário [FS003]
+> Titular não acessa link de ativação.
+
+## Extensões
+> Nenhuma.
+
+## Inclusões
+> Nenhuma.
+
+# Especificação | UC022 Realizar Cadastro Cliente
+
+## Esquema
+> ![](https://cdn.discordapp.com/attachments/884563806250995714/953087878064373801/cadastro.png)
+
+## Identificação
+> UC002 - Realizar Cadastro Proprietário
+
+## Função
+> O cliente cadastra suas informações pessoais no sistema.
+
+## Atores
+> Cliente
+
+## Pré-condição
+> 1. Titular da conta possuir todos os dados exigidos e acesso a internet.
+
+## Pós-condição
+> Cadastro pessoal realizado com sucesso.
+
+## Fluxo Principal
+> 1. Sistema solicita dados pessoais.
+> 2. Titular preenche dados pessoais.
+> 3. Sistema consulta se informações estão corretas e se existe CPF. [FS001]
 > 4. Sistema confirma cadastro e solicita que titular confirme via link por e-mail ativação da conta.
 > 5. Titular acessa link e ativa conta. [FS002]
 > 6. Sistema informa que conta foi ativada com sucesso.
@@ -225,53 +271,13 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 ## Inclusões
 > Nenhuma.
 
-# Especificação | UC006 Acionar setor jurídico
-
-## Esquema
-> ![](https://cdn.discordapp.com/attachments/884563806250995714/953455348730179625/setor_juridico.png)
-
-## Identificação
-> UC006 - Acionar setor jurídico
-
-## Função
-> O funcionario aciona o setor jurídico para que seja regularizada a situação financeira do aluguel.
-
-## Atores
-> Funcionário
-
-## Pré-condição
-> 1. Situação financeira do aluguel esta em atraso.
-> 2. Veículo não tenha sido devolvido.
-> 3. Pagamento não tenha sido realizado.
-
-## Pós-condição
-> Cliente é notificado por orgãos competentes responsaveis por atrasos ou não pagamentos.
-
-## Fluxo Principal
-> 1. Funcionario fazem login no sistema. [FS001]
-> 2. Funcionario acessa o sistema.
-> 3. Funcionario checa informações. [FS002]
-> 4. Funcionario envia informações para setor juridico.
-
-## Fluxos Secundário [FS001]
-> Funcionarionão não conseguem realizar login.
-
-## Fluxos Secundário [FS002]
-> Informações fiscais estão incorretas.
-
-## Extensões
-> Nenhuma.
-
-## Inclusões
-> Nenhuma.
-
-# Especificação | UC007 Notificar termino aluguel
+# Especificação | UC006 Notificar termino aluguel
 
 ## Esquema
 > ![](https://cdn.discordapp.com/attachments/884563806250995714/953464003861049395/notificar_termino_aluguel.png)
 
 ## Identificação
-> UC007 - Notificar termino aluguel
+> UC006 - Notificar termino aluguel
 
 ## Função
 > O funcionario checa se todos os alugueis em em atraso ou proximos de atrasar ja foram notificados pelo sistema.
@@ -308,7 +314,7 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 ## Inclusões
 > Nenhuma.
 
-# Especificação | UC008 Pagar proprietário
+# Especificação | UC007 Pagar proprietário
 
 ## Esquema
 > ![](https://cdn.discordapp.com/attachments/884563806250995714/953465336299135026/pagamento_proprietario.png)
