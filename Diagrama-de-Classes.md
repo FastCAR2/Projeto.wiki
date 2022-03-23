@@ -28,4 +28,4 @@ Classe que informa os dados de um individuo que não faz parte do negócio, mas 
 
 ## Classe Pedido
 
-Informa os atributos característicos do negócio.
+Informa os atributos característicos do negócio, como as informações do veiculo e a forma de pagamento.
