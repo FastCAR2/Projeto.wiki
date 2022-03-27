@@ -272,17 +272,14 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 ## Fluxo Principal
 > 1. Funcionario fazem login no sistema. [FS010]
 > 2. Funcionario acessa o sistema.
-> 3. Funcionario checa informações. [FS011]
-> 4. Funcionario re-envia informações para cliente. [FS012]
+> 3. Funcionario notifica cliente.
+> 4. Cliente confirma. [FS011]
 
 ## Fluxos Secundário [FS010]
 > Funcionarionão não conseguem realizar login.
 
 ## Fluxos Secundário [FS011]
-> Informações fiscais estão incorretas.
-
-## Fluxos Secundário [FS012]
-> Cliente não recebe notificação.
+> Cliente não responde, encaminhar para setor jurídico.
 
 ## Extensões
 > UC008 - Acionar setor jurídico
@@ -310,8 +307,34 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 
 ## Fluxo Principal
 > 1. Sistema registra os dados do proprietário para fazer o pagamento.
-> 3. Sistema envia os dados para o PayPAl.
-> 4. PayPal confirma a transação.
+> 2. Sistema envia os dados para o PayPAl.
+> 3. PayPal confirma a transação.
+
+## Extensões
+> Nenhuma.
+
+## Inclusões
+> Nenhuma.
+
+## Identificação
+> UC008 - Acionar setor Jurídico
+
+## Função
+> O sistema faz uma requisição ao Serasa.
+
+## Atores
+> Serasa
+
+## Pré-condição
+> 1. O prazo do aluguel se encerrou.
+> 2. Se perde o contato do cliente.
+
+## Pós-condição
+> Serasa confirma pedido.
+
+## Fluxo Principal
+> 1. Sistema prepara requisição para o Serasa
+> 2. Serasa confirma requisição.
 
 ## Extensões
 > Nenhuma.
