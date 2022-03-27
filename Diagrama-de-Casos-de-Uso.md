@@ -90,19 +90,10 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 > 3. Sistema consulta se informações estão corretas e se existe CPF. [FS002]
 > 4. Sistema solicita dados veículares.
 > 5. Titular preenche dados do veículo.
-> 6. Sistema consulta se informações estão corretas e se situação junto ao detran esta ok. [FS003]
-> 7. Sistema confirma cadastro e solicita que titular confirme via link por e-mail ativação da conta.
-> 8. Titular acessa link e ativa conta. [FS004]
-> 9. Sistema informa que conta foi ativada com sucesso.
+> 6. Sistema informa que conta foi ativada com sucesso.
 
 ## Fluxos Secundário [FS002]
 > Titular preenche informações incorretas.
-
-## Fluxos Secundário [FS003]
-> Veículo tem debitos pendentes.
-
-## Fluxos Secundário [FS004]
-> Titular não acessa link de ativação.
 
 ## Extensões
 > Nenhuma.
@@ -130,15 +121,15 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 ## Fluxo Principal
 > 1. Sistema solicita dados pessoais.
 > 2. Titular preenche dados pessoais.
-> 3. Sistema consulta se informações estão corretas e se existe CPF. [FS005]
+> 3. Sistema consulta se informações estão corretas e se existe CPF. [FS003]
 > 4. Sistema confirma cadastro e solicita que titular confirme via link por e-mail ativação da conta.
-> 5. Titular acessa link e ativa conta. [FS006]
+> 5. Titular acessa link e ativa conta. [FS004]
 > 6. Sistema informa que conta foi ativada com sucesso.
 
-## Fluxos Secundário [FS005]
+## Fluxos Secundário [FS003]
 > Titular preenche informações incorretas.
 
-## Fluxos Secundário [FS006]
+## Fluxos Secundário [FS004]
 > Titular não acessa link de ativação.
 
 ## Extensões
@@ -167,10 +158,10 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 
 ## Fluxo Principal
 > 1. Cliente insere os dados para o pagamento
-> 2. PayPal verifica e executa o pagamento. [FS007]
+> 2. PayPal verifica e executa o pagamento. [FS005]
 > 3. Sistema da baixa no pagamento.
 
-## Fluxos Secundário [FS007]
+## Fluxos Secundário [FS005]
 > Cliente não realiza pagamento.
 > Aluguel cancelado
 
@@ -202,12 +193,12 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 > Consulta em suposto pedido ré realizado com sucesso.
 
 ## Fluxo Principal
-> 1. Proprietario/Funcionario fazem login no sistema. [FS008]
+> 1. Proprietario/Funcionario fazem login no sistema. [FS006]
 > 2. Proprietario/Funcionario acessam a consulta de pedidos.
 > 3. Sistema consulta possíveis pedidos.
 > 4. Sistema informa pedidos disponíveis.
 
-## Fluxos Secundário [FS008]
+## Fluxos Secundário [FS006]
 > Proprietario/Funcionarionão não conseguem realizar login.
 >> Caso proprietario/funcionarionão não consiga realizar o login, o sistema trava inpedindo por alguns segundos novas tentativas.
 
@@ -237,11 +228,11 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 > Cadastro permanece correto ou é modificado.
 
 ## Fluxo Principal
-> 1. Funcionario fazem login no sistema. [FS009]
+> 1. Funcionario fazem login no sistema. [FS007]
 > 2. Funcionario acessam o cadastro.
 > 3. Funcionari checa informações.
 
-## Fluxos Secundário [FS009]
+## Fluxos Secundário [FS007]
 > Funcionarionão não conseguem realizar login.
 
 ## Extensões
@@ -270,15 +261,15 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 > Cliente é notificado por algum meio de comunicação cadastrado sobre data de vencimento e situação atual.
 
 ## Fluxo Principal
-> 1. Funcionario fazem login no sistema. [FS010]
+> 1. Funcionario fazem login no sistema. [FS008]
 > 2. Funcionario acessa o sistema.
 > 3. Funcionario notifica cliente.
-> 4. Cliente confirma. [FS011]
+> 4. Cliente confirma. [FS009]
 
-## Fluxos Secundário [FS010]
+## Fluxos Secundário [FS008]
 > Funcionarionão não conseguem realizar login.
 
-## Fluxos Secundário [FS011]
+## Fluxos Secundário [FS009]
 > Cliente não responde, encaminhar para setor jurídico.
 
 ## Extensões
