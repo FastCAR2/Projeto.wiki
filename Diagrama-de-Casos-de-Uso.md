@@ -20,10 +20,6 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 
 # Especificação | UC001 Realizar Pedido
 
-## Esquema
-
-> ![](https://cdn.discordapp.com/attachments/891495312785559589/896508996087873546/passo1.png)
-
 ## Identificação
 
 > UC001 - Realizar Pedido
@@ -71,9 +67,6 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 
 # Especificação | UC002 Realizar Cadastro Proprietário
 
-## Esquema
-> ![](https://cdn.discordapp.com/attachments/884563806250995714/953087878064373801/cadastro.png)
-
 ## Identificação
 > UC021 - Realizar Cadastro Proprietário
 
@@ -119,9 +112,6 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 
 # Especificação | UC022 Realizar Cadastro Cliente
 
-## Esquema
-> ![](https://cdn.discordapp.com/attachments/884563806250995714/953087878064373801/cadastro.png)
-
 ## Identificação
 > UC002 - Realizar Cadastro Proprietário
 
@@ -159,9 +149,6 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 
 # Especificação | UC003 Pagamento
 
-## Esquema
-> ![](https://cdn.discordapp.com/attachments/884563806250995714/953094895634120724/pagamento.png)
-
 ## Identificação
 > UC003 - Pagamento
 
@@ -196,9 +183,6 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 > Nenhuma.
 
 # Especificação | UC004 Verificar pedido
-
-## Esquema
-> ![](https://cdn.discordapp.com/attachments/884563806250995714/953099294381052044/verificar_pedido.png)
 
 ## Identificação
 > UC004 - Verificar pedido
@@ -237,9 +221,6 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 
 # Especificação | UC005 Verificar cadastro
 
-## Esquema
-> ![](https://cdn.discordapp.com/attachments/884563806250995714/953453412773691432/verifica.png)
-
 ## Identificação
 > UC005 - Verificar cadastro
 
@@ -272,9 +253,6 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 > Nenhuma.
 
 # Especificação | UC006 Notificar termino aluguel
-
-## Esquema
-> ![](https://cdn.discordapp.com/attachments/884563806250995714/953464003861049395/notificar_termino_aluguel.png)
 
 ## Identificação
 > UC006 - Notificar termino aluguel
@@ -315,9 +293,6 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 > Nenhuma.
 
 # Especificação | UC007 Pagar proprietário
-
-## Esquema
-> ![](https://cdn.discordapp.com/attachments/884563806250995714/953465336299135026/pagamento_proprietario.png)
 
 ## Identificação
 > UC007 - Checar pagamento ao proprietário
