@@ -8,7 +8,7 @@
 
 # Diagrama de Sequência | UC022 REALIZAR CADASTRO CLIENTE
 
-![](https://cdn.discordapp.com/attachments/891495312785559589/957719484645400646/Diagrama_de_sequencia_3.drawio_1.png)
+![](https://cdn.discordapp.com/attachments/891495312785559589/957722411015491594/Diagrama_de_sequencia_3.drawio_2.png)
 
 
 
