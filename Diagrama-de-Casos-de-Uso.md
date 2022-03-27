@@ -280,7 +280,7 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 > UC006 - Notificar termino aluguel
 
 ## Função
-> O funcionario checa se todos os alugueis em em atraso ou proximos de atrasar ja foram notificados pelo sistema.
+> O funcionario checa se todos os alugueis em atraso ou proximos de atrasar ja foram notificados pelo sistema.
 
 ## Atores
 > Funcionário
