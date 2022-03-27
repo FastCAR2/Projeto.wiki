@@ -10,5 +10,9 @@
 
 ![](https://cdn.discordapp.com/attachments/891495312785559589/957722411015491594/Diagrama_de_sequencia_3.drawio_2.png)
 
+# Diagrama de Sequência | UC003 PAGAMENTO
+
+![](https://cdn.discordapp.com/attachments/891495312785559589/957731472821854369/Diagrama_de_sequencia_4.drawio.png)
+
 
 
