@@ -1,6 +1,6 @@
 # Diagrama de Sequência | UC001 REALIZAR PEDIDO
 
-![](https://cdn.discordapp.com/attachments/891495312785559589/957696306741133372/Diagrama_de_sequencia_1.drawio.png)
+![](https://cdn.discordapp.com/attachments/891495312785559589/957727313267675216/Diagrama_de_sequencia_1.drawio.png)
 
 # Diagrama de Sequência | UC021 REALIZAR CADASTRO PROPRIETÁRIO
 
