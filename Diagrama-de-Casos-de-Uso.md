@@ -1,4 +1,4 @@
-![](https://cdn.discordapp.com/attachments/891495312785559589/957653463951614032/Casos_de_uso.drawio.png)
+![](https://cdn.discordapp.com/attachments/891495312785559589/957666979030904892/caso_de_uso.drawio.png)
 
 ***
 
@@ -153,28 +153,26 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 > UC003 - Pagamento
 
 ## Função
-> O cliente realiza um pagamento referente ao aluguel contratado.
+> O cliente realiza um pagamento referente ao aluguel contratado via PayPal.
 
 ## Atores
 > Cliente
+> PayPal
 
 ## Pré-condição
 > 1. Contrato de aluguel já tenha sido finalizado.
-> 2. Veículo já tenha sido devolvido.
 
 ## Pós-condição
 > Pagamento realizado com sucesso.
 
 ## Fluxo Principal
-> 1. Sistema busca valores financeiros pendentes.
-> 2. Sistema informa boletos para cada pendencia financeira.
-> 3. Cliente realiza pagamento. [FS007]
-> 4. Sistema da baixa no pagamento.
-> 5. Sistema informa situação fical OK.
+> 1. Cliente insere os dados para o pagamento
+> 2. PayPal verifica e executa o pagamento. [FS007]
+> 3. Sistema da baixa no pagamento.
 
 ## Fluxos Secundário [FS007]
 > Cliente não realiza pagamento.
->> Caso cliente não realize pagamento em determinado tempo sistema gera cobrança nos orgãos cabiveis.
+> Aluguel cancelado
 
 ## Extensões
 > Nenhuma.
@@ -252,7 +250,7 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 ## Inclusões
 > Nenhuma.
 
-# Especificação | UC006 Notificar termino aluguel
+# Especificação | UC006 Notificação do término do Aluguel
 
 ## Identificação
 > UC006 - Notificar termino aluguel
@@ -287,44 +285,33 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 > Cliente não recebe notificação.
 
 ## Extensões
-> Nenhuma.
+> UC008 - Acionar setor jurídico
 
 ## Inclusões
-> Nenhuma.
+> UC007 - Realizar Pagamento ao Proprietário.
 
-# Especificação | UC007 Pagar proprietário
+# Especificação | UC007 Realizar Pagamento ao Proprietário
 
 ## Identificação
-> UC007 - Checar pagamento ao proprietário
+> UC007 - Realizar pagamento ao proprietário
 
 ## Função
-> O funcionario checa se todos os alugueis realizados foram pagos pelo sistema.
+> O sistema aciona o PayPal para depositar o dinheiro na conta do Proprietário.
 
 ## Atores
-> Funcionário
+> PayPal
 
 ## Pré-condição
-> 1. Aluguel ter sido realizado com sucesso.
-> 2. Veículo já tenha sido devolvido ao proprietário.
-> 3. Dados bancários do proprietário estejam corretos.
+> 1. O prazo do aluguel se encerrou.
+> 2. Dados bancários do proprietário estejam corretos.
 
 ## Pós-condição
-> Proprietário é informado que o valor ja foi depositado em conta cadastrada.
+> PayPal informa que o dinheiro foi depositado com sucesso.
 
 ## Fluxo Principal
-> 1. Funcionario fazem login no sistema. [FS013]
-> 2. Funcionario acessa o sistema.
-> 3. Funcionario checa informações. [FS014]
-> 4. Funcionario autorizada pagamento na conta cadastrada. [FS015]
-
-## Fluxos Secundário [FS013]
-> Funcionarionão não conseguem realizar login.
-
-## Fluxos Secundário [FS014]
-> Informações bancárias estão incorretas.
-
-## Fluxos Secundário [FS015]
-> Proprietário não recebe valor por outras questões.
+> 1. Sistema registra os dados do proprietário para fazer o pagamento.
+> 3. Sistema envia os dados para o PayPAl.
+> 4. PayPal confirma a transação.
 
 ## Extensões
 > Nenhuma.
