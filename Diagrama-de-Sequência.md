@@ -4,7 +4,7 @@
 
 # Diagrama de Sequência | UC021 REALIZAR CADASTRO PROPRIETÁRIO
 
-![](https://cdn.discordapp.com/attachments/891495312785559589/957716723346309140/Diagrama_de_sequencia_2.drawio.png)
+![](https://cdn.discordapp.com/attachments/891495312785559589/957721844016885780/Diagrama_de_sequencia_2.drawio_1.png)
 
 # Diagrama de Sequência | UC022 REALIZAR CADASTRO CLIENTE
 
