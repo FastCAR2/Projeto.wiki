@@ -94,21 +94,21 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 ## Fluxo Principal
 > 1. Sistema solicita dados pessoais.
 > 2. Titular preenche dados pessoais.
-> 3. Sistema consulta se informações estão corretas e se existe CPF. [FS001]
+> 3. Sistema consulta se informações estão corretas e se existe CPF. [FS002]
 > 4. Sistema solicita dados veículares.
 > 5. Titular preenche dados do veículo.
-> 6. Sistema consulta se informações estão corretas e se situação junto ao detran esta ok. [FS002]
+> 6. Sistema consulta se informações estão corretas e se situação junto ao detran esta ok. [FS003]
 > 7. Sistema confirma cadastro e solicita que titular confirme via link por e-mail ativação da conta.
-> 8. Titular acessa link e ativa conta. [FS003]
+> 8. Titular acessa link e ativa conta. [FS004]
 > 9. Sistema informa que conta foi ativada com sucesso.
 
-## Fluxos Secundário [FS001]
+## Fluxos Secundário [FS002]
 > Titular preenche informações incorretas.
 
-## Fluxos Secundário [FS002]
+## Fluxos Secundário [FS003]
 > Veículo tem debitos pendentes.
 
-## Fluxos Secundário [FS003]
+## Fluxos Secundário [FS004]
 > Titular não acessa link de ativação.
 
 ## Extensões
@@ -140,15 +140,15 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 ## Fluxo Principal
 > 1. Sistema solicita dados pessoais.
 > 2. Titular preenche dados pessoais.
-> 3. Sistema consulta se informações estão corretas e se existe CPF. [FS001]
+> 3. Sistema consulta se informações estão corretas e se existe CPF. [FS005]
 > 4. Sistema confirma cadastro e solicita que titular confirme via link por e-mail ativação da conta.
-> 5. Titular acessa link e ativa conta. [FS002]
+> 5. Titular acessa link e ativa conta. [FS006]
 > 6. Sistema informa que conta foi ativada com sucesso.
 
-## Fluxos Secundário [FS001]
+## Fluxos Secundário [FS005]
 > Titular preenche informações incorretas.
 
-## Fluxos Secundário [FS002]
+## Fluxos Secundário [FS006]
 > Titular não acessa link de ativação.
 
 ## Extensões
@@ -181,11 +181,11 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 ## Fluxo Principal
 > 1. Sistema busca valores financeiros pendentes.
 > 2. Sistema informa boletos para cada pendencia financeira.
-> 3. Cliente realiza pagamento. [FS001]
+> 3. Cliente realiza pagamento. [FS007]
 > 4. Sistema da baixa no pagamento.
 > 5. Sistema informa situação fical OK.
 
-## Fluxos Secundário [FS001]
+## Fluxos Secundário [FS007]
 > Cliente não realiza pagamento.
 >> Caso cliente não realize pagamento em determinado tempo sistema gera cobrança nos orgãos cabiveis.
 
@@ -220,12 +220,12 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 > Consulta em suposto pedido ré realizado com sucesso.
 
 ## Fluxo Principal
-> 1. Proprietario/Funcionario fazem login no sistema. [FS001]
+> 1. Proprietario/Funcionario fazem login no sistema. [FS008]
 > 2. Proprietario/Funcionario acessam a consulta de pedidos.
 > 3. Sistema consulta possíveis pedidos.
 > 4. Sistema informa pedidos disponíveis.
 
-## Fluxos Secundário [FS001]
+## Fluxos Secundário [FS008]
 > Proprietario/Funcionarionão não conseguem realizar login.
 >> Caso proprietario/funcionarionão não consiga realizar o login, o sistema trava inpedindo por alguns segundos novas tentativas.
 
@@ -258,11 +258,11 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 > Cadastro permanece correto ou é modificado.
 
 ## Fluxo Principal
-> 1. Funcionario fazem login no sistema. [FS001]
+> 1. Funcionario fazem login no sistema. [FS009]
 > 2. Funcionario acessam o cadastro.
 > 3. Funcionari checa informações.
 
-## Fluxos Secundário [FS001]
+## Fluxos Secundário [FS009]
 > Funcionarionão não conseguem realizar login.
 
 ## Extensões
@@ -294,18 +294,18 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 > Cliente é notificado por algum meio de comunicação cadastrado sobre data de vencimento e situação atual.
 
 ## Fluxo Principal
-> 1. Funcionario fazem login no sistema. [FS001]
+> 1. Funcionario fazem login no sistema. [FS010]
 > 2. Funcionario acessa o sistema.
-> 3. Funcionario checa informações. [FS002]
-> 4. Funcionario re-envia informações para cliente. [FS003]
+> 3. Funcionario checa informações. [FS011]
+> 4. Funcionario re-envia informações para cliente. [FS012]
 
-## Fluxos Secundário [FS001]
+## Fluxos Secundário [FS010]
 > Funcionarionão não conseguem realizar login.
 
-## Fluxos Secundário [FS002]
+## Fluxos Secundário [FS011]
 > Informações fiscais estão incorretas.
 
-## Fluxos Secundário [FS003]
+## Fluxos Secundário [FS012]
 > Cliente não recebe notificação.
 
 ## Extensões
@@ -337,18 +337,18 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 > Proprietário é informado que o valor ja foi depositado em conta cadastrada.
 
 ## Fluxo Principal
-> 1. Funcionario fazem login no sistema. [FS001]
+> 1. Funcionario fazem login no sistema. [FS013]
 > 2. Funcionario acessa o sistema.
-> 3. Funcionario checa informações. [FS002]
-> 4. Funcionario autorizada pagamento na conta cadastrada. [FS003]
+> 3. Funcionario checa informações. [FS014]
+> 4. Funcionario autorizada pagamento na conta cadastrada. [FS015]
 
-## Fluxos Secundário [FS001]
+## Fluxos Secundário [FS013]
 > Funcionarionão não conseguem realizar login.
 
-## Fluxos Secundário [FS002]
+## Fluxos Secundário [FS014]
 > Informações bancárias estão incorretas.
 
-## Fluxos Secundário [FS003]
+## Fluxos Secundário [FS015]
 > Proprietário não recebe valor por outras questões.
 
 ## Extensões
