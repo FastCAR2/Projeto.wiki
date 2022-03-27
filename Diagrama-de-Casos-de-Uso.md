@@ -122,15 +122,10 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 > 1. Sistema solicita dados pessoais.
 > 2. Titular preenche dados pessoais.
 > 3. Sistema consulta se informações estão corretas e se existe CPF. [FS003]
-> 4. Sistema confirma cadastro e solicita que titular confirme via link por e-mail ativação da conta.
-> 5. Titular acessa link e ativa conta. [FS004]
-> 6. Sistema informa que conta foi ativada com sucesso.
+> 4. Sistema informa que conta foi ativada com sucesso.
 
 ## Fluxos Secundário [FS003]
 > Titular preenche informações incorretas.
-
-## Fluxos Secundário [FS004]
-> Titular não acessa link de ativação.
 
 ## Extensões
 > Nenhuma.
