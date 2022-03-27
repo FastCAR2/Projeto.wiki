@@ -316,8 +316,10 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 ## Inclusões
 > Nenhuma.
 
+# Especificação | UC008 Acionar Setor Jurídico
+
 ## Identificação
-> UC008 - Acionar setor Jurídico
+> UC008 - Aciona setor Jurídico
 
 ## Função
 > O sistema faz uma requisição ao Serasa.
