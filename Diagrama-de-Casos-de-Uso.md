@@ -65,7 +65,7 @@ Chega cadastro do cliente e proprietário, adiciona veículo ao catálogo, bloqu
 
 > Nenhuma.
 
-# Especificação | UC002 Realizar Cadastro Proprietário
+# Especificação | UC021 Realizar Cadastro Proprietário
 
 ## Identificação
 > UC021 - Realizar Cadastro Proprietário
