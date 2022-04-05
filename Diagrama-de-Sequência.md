@@ -4,7 +4,7 @@
 
 # Diagrama de Sequência | UC021 REALIZAR CADASTRO PROPRIETÁRIO
 
-![](https://imgur.com/a/5aOMePt)
+![](https://imgur.com/rrsYwow)
 
 # Diagrama de Sequência | UC022 REALIZAR CADASTRO CLIENTE
 
