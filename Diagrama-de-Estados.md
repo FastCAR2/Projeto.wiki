@@ -8,3 +8,7 @@
 # Diagrama de Estado das Classes Pedido
 
 ![](https://cdn.discordapp.com/attachments/343463545159024651/963062033434157156/Untitled_Diagram.drawio_1.png)
+
+# Diagrama de Estado da Classe Carro
+
+![](https://cdn.discordapp.com/attachments/884563806250995717/963166015892623420/Untitled_Diagram.drawio.png)
