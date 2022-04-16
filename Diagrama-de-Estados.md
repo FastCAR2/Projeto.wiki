@@ -2,7 +2,7 @@
 
 # Diagrama de Estado das Classe Cliente e Proprietário
 
-![](https://cdn.discordapp.com/attachments/891495312785559589/962408205940584539/Diagrama_cadastro.drawio.png)
+![](https://cdn.discordapp.com/attachments/891495312785559589/964918461526597782/Diagrama_cadastro.drawio_1.png)
 
 
 # Diagrama de Estado das Classes Pedido
