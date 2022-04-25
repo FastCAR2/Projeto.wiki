@@ -5,7 +5,7 @@ Mais dois tema livre
 
 Diagrama do pedido
 
-![](https://cdn.discordapp.com/attachments/882023342004133919/966394940852691084/pedido.drawio.png)
+![](https://i.imgur.com/aBWjXHk.png)
 
 Diagrama do cadastro
 
