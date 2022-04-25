@@ -1,7 +1,7 @@
 Sistema total (uc tipico)
 Mais dois tema livre
 
-![](https://imgur.com/J60e3aC)
+![](https://i.imgur.com/J60e3aC.png)
 
 Diagrama do pedido
 
