@@ -9,6 +9,6 @@ Diagrama do pedido
 
 Diagrama do cadastro
 
-![](https://cdn.discordapp.com/attachments/882023342004133919/966469278196989963/Untitled_Diagram.drawio_3.png)
+![](https://i.imgur.com/qf6TFYG.png)
 
 
